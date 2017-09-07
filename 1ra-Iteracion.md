@@ -13,7 +13,7 @@ Objetivo: Conocer la reacciones, opiniones y consejos del mercado potencial de n
 producto. Con el fin de hacer un análisis de la mismas, retroalimentar el proyecto y ofrecer un
 producto que satisfaga el gusto de la mayoría de nuestro mercado potencial.
 
-####Prueba #1
+<h4>Prueba #1</h4>
 
 Sujeto: Masculino.
 
@@ -25,7 +25,7 @@ Opinión: El juego se ve bien gráficamente, pero se vuelve muy difícil rápida
 sistema para apuntar el arma no es muy flexible. Tal vez pagaría por el sí ofreciera más armas y
 personajes y arreglaran lo que comento.
 
-####Prueba #2
+<h4>Prueba #2</h4>
 
 Sujeto: Femenino.
 
@@ -39,7 +39,7 @@ como algún punto de guardado o un sistema de vidas ( 3 vidas por juego por ejem
 te las termines reapareces donde te quedaste. Mejorar la dinámica para apuntar y la tecla
 espaciadora no sirve para saltar. Agreguen un personaje femenino.
 
-####Prueba #3
+<h4>Prueba #3</h4>
 
 Sujeto: Masculino.
 
@@ -49,7 +49,7 @@ Opinión: Se ve interesante, pero no avanza, es decir le gustaría poder moverse
 mejorar armas y luchar contra jefes. Así como escoger otros personajes. Pagaría por el juego si te
 incluyera personajes desbloqueados y/o armas.
 
-####Prueba #4
+<h4>Prueba #4</h4>
 
 Sujeto: Masculino.
 
@@ -60,7 +60,7 @@ conforme avanza el tiempo, porque son difíciles de matar. Me gustaría que mane
 solo una. Y que en el escenario hubiera objetos regados para curarte o congelar a los enemigos
 por un tiempo.
 
-####Prueba #5
+<h4>Prueba #5</h4>
 
 Sujeto: Masculino.
 
