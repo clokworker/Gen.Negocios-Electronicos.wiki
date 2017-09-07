@@ -70,3 +70,31 @@ Opinión: No se puede girar el personaje a los lados ni saltar. Me gusta de que 
 diseño. Le faltan bosses armas o mejoras y personajes. Tal cual esta no pagaría por el pero si lo
 jugaría.
 
+
+### Michel Alejandro:
+### Ubicacion: -
+
+Se puso a un niño a jugar, al escuchar y ver los demás niños, rápidamente llamo su atención.
+Curiosos del videojuego, preguntaban que era, de que trataba etc etc.
+
+Los primeros niños tenían problemas para acoplarse a los controles siendo movimiento las teclas
+A,S,D y W, y moviendo la mira y disparando con el mouse. Pero al pasar el tiempo se iban
+acostumbrando.
+
+Los niños opinaban que era un juego entretenido, pero que le faltaba niveles e historia. Ya que no
+había una historia y solo sabían que trataba de matar a los monitos que salían y ya.
+
+En resumen, el juego es llamativo y divertido según los infantes, solo que si le falta historia o algo
+que los adentre a él y más niveles etc.
+
+### Erick Antonio:
+### Ubicacion: -
+
+Sujeto: Masculino.
+
+Edad: 41 años.
+
+Reacción: El sujeto no esta interesado.
+
+Opinión: "Compa es un juego para morros, yo solo jeugos para gente madura como FIFA".
+
