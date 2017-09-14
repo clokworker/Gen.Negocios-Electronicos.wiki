@@ -19,10 +19,10 @@ Para esto (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) hará uso de cualquier objeto que 
 <ul>
   <li>Habrá dos tipos de modos de juego:
 
-    <ul>
-      <li>Charlie estará despierto siempre detrás de (Ruperto,Bono,Kimbo,Piwi,Bob,Robby).</li>
-      <li>En el modo bonus Charlie estará dormido y (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) evitara a toda costa que los monstruos lleguen a Charlie.</li>
-    </ul>
+    `<ul>`
+      `<li>Charlie estará despierto siempre detrás de (Ruperto,Bono,Kimbo,Piwi,Bob,Robby).</li>`
+      `<li>En el modo bonus Charlie estará dormido y (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) evitara a toda costa que los monstruos lleguen a Charlie.</li>`
+    `</ul>`
 
   </li>
   <li>Jefes:
