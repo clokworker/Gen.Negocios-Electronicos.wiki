@@ -1,6 +1,6 @@
-#Segunda iteración
+# Segunda iteración
 
-###Escribir los problemas o sugerencias del cliente
+### Escribir los problemas o sugerencias del cliente
 
 <ul>
   <li>No hay niveles</li>
@@ -9,12 +9,12 @@
   <li>Enemigos por oleadas</li>
 </ul>
 
-###Escribir una pequeña historia o tema del juego, tomando en cuenta las sugerencias del cliente.
+### Escribir una pequeña historia o tema del juego, tomando en cuenta las sugerencias del cliente.
 
 El juego comienza donde un niño llamado Charlie al irse dormir, es acosado por seres que habitan bajo su cama. Su oso Teddy llamado (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) tiene la misión de cuidarlo hasta el amanecer.
 Para esto (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) hará uso de cualquier objeto que este a su disposición para cumplir con esta gran hazaña.
 
-###Dar ideas del tema del videojuego y su desarrollo
+### Dar ideas del tema del videojuego y su desarrollo
 
 <ul>
   <li>Habrá dos tipos de modos de juego:
