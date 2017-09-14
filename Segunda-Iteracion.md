@@ -24,35 +24,35 @@ Para esto (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) hará uso de cualquier objeto que 
    <li>En el modo bonus Charlie estará dormido y (Ruperto,Bono,Kimbo,Piwi,Bob,Robby) evitara a toda costa que los monstruos lleguen a Charlie.</li>
    </ul>
 
-  </li>
-  <li>Jefes:
+ </li>
+ <li>Jefes:
 
     Se implementara una serie de jefes especificos, estos pareceran cada 10 oleadas. Se adquirira modelos para esto.
 
-  </li>
-  <li>Oleadas:
+ </li>
+ <li>Oleadas:
 
      Cada cierto score, se veran grandes cantidades de monstruos aparecer.
 
-  </li>
-  <li>Armas:
+ </li>
+ <li>Armas:
 
     Se planea mejorar las armas conforme se avanze en el jeugo emdiante logro de desafios.
 
-  </li>
-  <li>Objetos:
+ </li>
+ <li>Objetos:
 
     Se buscara implementar objetos, y estos seran una entrada del jeugo, se adquiriran mediante anuncios o compras.
 
-  </li>
-  <li>Vidas:
+ </li>
+ <li>Vidas:
 
     Se implementara un sistema de vidas, se considerara si sera de pago o vidas limitadas en general, por definir el como obtener.
 
-  </li>
-  <li>Monetizacion:
+ </li>
+ <li>Monetizacion:
 
     El juego sera financiado mediante dos ingresos, publicidad por diversos objetos y una campaña de crowdsourcing.
 
-  </li>
+ </li>
 </ul>
