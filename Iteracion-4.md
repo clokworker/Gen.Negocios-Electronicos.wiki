@@ -87,4 +87,4 @@ Nuestro equipo ha revisado la campaña que realizaste, y desafortunadamente ha s
 -	El producto o servicio infringe leyes de legalidad y regulación en uno o mas países de distribución.
 Si deseas apelar a tu caso, puedes realizarlo mediante un ticket de soporte.
 </p>
-> \\-	Mensaje enviado por Kickstarter
+> <p>-</p>	Mensaje enviado por Kickstarter
