@@ -8,9 +8,9 @@
 
 Así mismo se buscaron nuevas opciones de crowdfunding como plan alternativo, como **playbusiness** o  **Indiegogo**.
 
-En playbusiness se aceptan proyectos innovadores con enfoque de negocio. Por innovador entienden tecnología, modelo de negocio o producto. Por negocio, que el proyecto no sea sólo un invento divertido, sino que tenga valor comercial y, de alguna manera, genere ingresos.
+* En playbusiness se aceptan proyectos innovadores con enfoque de negocio. Por innovador entienden tecnología, modelo de negocio o producto. Por negocio, que el proyecto no sea sólo un invento divertido, sino que tenga valor comercial y, de alguna manera, genere ingresos.
 
-Indiegogo es muy parecido a Kickstarter más sin embargo se realiza el pago incluso si la meta no es alcanzada, convirtiéndose más en una plataforma de donaciones que de proyectos.
+* Indiegogo es muy parecido a Kickstarter más sin embargo se realiza el pago incluso si la meta no es alcanzada, convirtiéndose más en una plataforma de donaciones que de proyectos.
 
 
 Sin embargo, no se llegó a implementar por la desintegración del equipo de trabajo y por ende no se pudieron solucionar en su totalidad todos los problemas señalados por kickstarter para implementar la nueva campaña o alguna otra en cualquiera de las otras dos opciones planteadas. 
