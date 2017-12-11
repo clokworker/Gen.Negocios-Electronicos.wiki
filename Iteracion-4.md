@@ -39,40 +39,52 @@ Nuestros donadores, de acuerdo a la cantidad que donen, podrana acceder a difere
     </li>
     <li>Vacacionista dormilón – 850 MXN:
         <ul>
-            <li>o	Todo lo incluido en las etapas anteriores.</li>
-            <li>o	¡Un oso teddy (peluche 40 cms.) para que te acompañe en tus sueños!</li>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>¡Un oso teddy (peluche 40 cms.) para que te acompañe en tus sueños!</li>
         </ul>
-    <li>
-•	Niño dormido – 1200 MXN:
-o	Todo lo incluido en las etapas anteriores.
-o	Un libro de arte conceptual historia y cuentos.
-•	Soñador lucido – 1500 MXN:
-o	Todo lo incluido en las etapas anteriores.
-o	Una almohada con todos tus teddy favoritos, ¡Dulces sueños!
-•	Viajero de los sueños – 2500 MXN:
-o	Todo lo incluido en las etapas anteriores.
-o	Un teddy desbloqueable a tu estilo.
-•	Guardian de los sueños – 4000 MXN:
-o	Todo lo incluido en las etapas anteriores.
-o	Tu nombre aparecerá en los créditos
-o	Tu cuarto será un nivel.
-•	Hijo de Morfeo – 6000 MXN:
-o	Todo lo incluido en las etapas anteriores.
-o	Un peluche gigante de colección.
-o	Ven a conocer a los desarrolladores (Incluye una cena con los desarrolladores, no incluye transporte).
+    </li>
+    <li>Niño dormido – 1200 MXN:
+        <ul>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>Un libro de arte conceptual historia y cuentos.</li>
+        </ul>
+    </li>
+    <li>Soñador lucido – 1500 MXN:
+        <ul>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>Una almohada con todos tus teddy favoritos, ¡Dulces sueños!</li>
+        <ul>    
+    </li>
+    <li>Viajero de los sueños – 2500 MXN:
+        <ul>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>Un teddy desbloqueable a tu estilo.</li>
+        </ul>
+    </li>
+    <li>Guardian de los sueños – 4000 MXN:
+        <ul>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>Tu nombre aparecerá en los créditos</li>
+            <li>Tu cuarto será un nivel.</li>
+        </ul>
+    </li>
+    <li>Hijo de Morfeo – 6000 MXN:
+        <ul>
+            <li>Todo lo incluido en las etapas anteriores.</li>
+            <li>Un peluche gigante de colección.</li>
+            <li>Ven a conocer a los desarrolladores (Incluye una cena con los desarrolladores, no incluye transporte ni hospedaje).</li>
+        </ul>
+    </li>
 </ul>
 
 
-
-
-
-Resultados
-Se implemento una campaña en Kickstarter y el resultado fue desafortunado, se nos retiró de la campaña por el siguiente motivo: 
-Hola, (nombre del proyecto),
+## Resultados
+<p>Se implemento una campaña en Kickstarter y el resultado fue desafortunado, se nos retiró de la campaña por el siguiente motivo: 
+Hola, InserCoin,
 Nuestro equipo ha revisado la campaña que realizaste, y desafortunadamente ha sido dada de baja por una o mas de las siguientes razones:
-•	Se detecto fraude/scam/publicidad engañosa/información falsa.
-•	Bajas posibilidades de que el producto alcanzara a producir sus entregas prometidas.
-•	El producto o servicio infringe leyes de legalidad y regulación en uno o mas países de distribución.
+-	Se detecto fraude/scam/publicidad engañosa/información falsa.
+-	Bajas posibilidades de que el producto alcanzara a producir sus entregas prometidas.
+-	El producto o servicio infringe leyes de legalidad y regulación en uno o mas países de distribución.
 Si deseas apelar a tu caso, puedes realizarlo mediante un ticket de soporte.
-
--	Mensaje enviado por Kickstarter
+</p>
+> `-`	Mensaje enviado por Kickstarter
