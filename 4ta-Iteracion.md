@@ -88,3 +88,7 @@ Nuestro equipo ha revisado la campaña que realizaste, y desafortunadamente ha s
 Si deseas apelar a tu caso, puedes realizarlo mediante un ticket de soporte.
 </p>
 <pre>- Mensaje enviado por Kickstarter</pre>
+
+<div>
+<img src="http://drive.google.com/uc?export=view&id=1oS8fbvM9hUNJ-o6cEB_0t00DH_QGePhN">
+</div>
